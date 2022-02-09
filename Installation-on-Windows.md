@@ -26,3 +26,32 @@
 - Any settings that can be specified in the config file can also be specified on the command line, using the `-E` syntax as follows:
 
     `# .\bin\elasticsearch.bat -Ecluster.name=my_cluster -Enode.name=node_1`
+
+
+### Fifth Step: 
+- Check that Elasticsearch is running
+- You can test that your Elasticsearch node is running by sending an HTTP request to port `9200` on `localhost:`
+
+    `# GET /`
+
+which should give you a response something like this:
+
+    {
+      "name" : "Cp8oag6",
+      "cluster_name" : "elasticsearch",
+      "cluster_uuid" : "AT69_T_DTp-1qgIJlatQqA",
+      "version" : {
+        "number" : "7.17.0",
+        "build_flavor" : "default",
+        "build_type" : "tar",
+        "build_hash" : "f27399d",
+        "build_date" : "2016-03-30T09:51:41.449Z",
+        "build_snapshot" : false,
+        "lucene_version" : "8.11.1",
+        "minimum_wire_compatibility_version" : "1.2.3",
+        "minimum_index_compatibility_version" : "1.2.3"
+      },
+      "tagline" : "You Know, for Search"
+    }
+
+### Sixth Step: 
